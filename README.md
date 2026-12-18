@@ -59,6 +59,13 @@
 
 ### 基本操作
 
+0.可以直接点击节点右侧的检测按钮或者延迟按钮进行测速  
+
+<img width="367" height="67" alt="image" src="https://github.com/user-attachments/assets/1e304c95-cd4f-44d5-9b31-7773d279fc92" />
+|
+<img width="364" height="69" alt="image" src="https://github.com/user-attachments/assets/64c353b2-ec80-4fcd-ae4e-bbee5d8bd631" />
+
+
 1. 打开「代理」页
 2. 每个代理组标题那一行就是工具栏，从左到右：
    - 定位当前节点、**测延迟**、**测速**、排序、显示详情、搜索
