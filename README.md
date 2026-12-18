@@ -1,3 +1,7 @@
+# 仅作备份自用：https://github.com/yijiu2025/clash-verge-rev
+-
+-
+-
 # Clash Verge Rev — 个人构建（含节点测速）
 
 > 基于上游 [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) **v2.5.9** 的个人 fork。
