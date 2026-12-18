@@ -120,7 +120,7 @@
 | https://cachefly.cachefly.net/100mb.test | 
 | https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-live-server-amd64.iso | 
 | V2RAY自带的测速链接： | 
-| https://cachefly.cachefly.net/50mb.test | 
+| https://cachefly.cachefly.net/50mb.test | 建议使用这个
 | https://cachefly.cachefly.net/100mb.test | 
 | https://cachefly.cachefly.net/1mb.test | 
 | https://cachefly.cachefly.net/10mb.test | 
