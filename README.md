@@ -114,8 +114,21 @@
 | Cloudflare（50 MB） | 速度快的线路可用，但会拒绝过大的 `bytes` 参数，偶尔 TLS 握手失败 |
 | CacheFly（100 MB） | 备用国际源 |
 | TUNA 清华镜像（ISO） | 测国内直连带宽，走代理测反而不准 |
+| 内置的测速链接：| 
+| https://proof.ovh.net/files/100Mb.dat |
+| https://speed.cloudflare.com/__down?bytes=52428800 | 
+| https://cachefly.cachefly.net/100mb.test | 
+| https://mirrors.tuna.tsinghua.edu.cn/ubuntu-releases/22.04/ubuntu-22.04.5-live-server-amd64.iso | 
+| V2RAY自带的测速链接： | 
+| https://cachefly.cachefly.net/50mb.test | 
+| https://cachefly.cachefly.net/100mb.test | 
+| https://cachefly.cachefly.net/1mb.test | 
+| https://cachefly.cachefly.net/10mb.test | 
+| https://speed.cloudflare.com/__down?bytes=10000000 | 
+| https://speed.cloudflare.com/__down?bytes=50000000 | 
+| https://speed.cloudflare.com/__down?bytes=99999999 | 
 
----
+-
 
 ## 常见问题
 
