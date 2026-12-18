@@ -70,7 +70,10 @@
 2. 每个代理组标题那一行就是工具栏，从左到右：
    - 定位当前节点、**测延迟**、**测速**、排序、显示详情、搜索
 3. 工具栏上的输入框就是**测速地址**，可以留空
+<img width="742" height="106" alt="image" src="https://github.com/user-attachments/assets/e9c6a526-b2ce-4dd7-98fc-a515e1f824f0" />
+
 4. 点 **测速按钮**（播放图标）开始
+<img width="345" height="92" alt="image" src="https://github.com/user-attachments/assets/fd6323eb-5dfa-40c8-9ffb-1517d59a0a02" />
 
 ### 测试中的交互
 
